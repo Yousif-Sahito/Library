@@ -17,5 +17,11 @@ The default database settings are localhost, port 3306, database campusreads_db,
 - dashboard.php - Loans and catalogue CRUD
 - about.php - Project information
 
+## Screenshots
+- Home page: docs/screenshots/home.png
+- Book catalogue: docs/screenshots/catalogue.png
+- Borrowing form: docs/screenshots/borrow-form.png
+- Solved lab handout: docs/Web-Engineering-Lab-01-Solved.odt
+
 ## Safety
 This demo has no login and is intended only for local use with fictional information. All mutations use POST and CSRF tokens. Borrowing, returns and quantity edits use transactions and row locks.
