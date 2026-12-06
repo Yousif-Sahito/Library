@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.zip
+Thumbs.db
+Desktop.ini
+CampusReads_Planning/MASTER_PROMPT.md
